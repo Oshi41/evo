@@ -1,0 +1,177 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #e8ecff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0b1023;
+}
+
+.app-root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.hud {
+  position: absolute;
+  z-index: 2;
+}
+
+.top-title {
+  top: 24px;
+  left: 24px;
+}
+
+.top-title h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.top-title p {
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
+.overlay-button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(90deg, #7c4dff, #00bcd4);
+  box-shadow: 0 0 18px #7c4dffaa;
+  cursor: pointer;
+}
+
+.strategy-select {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(950px, 92vw);
+}
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.strategy-card {
+  border: 1px solid #ffffff33;
+  border-radius: 14px;
+  text-align: left;
+  color: white;
+  background: #0f1b3a;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.strategy-card.red {
+  box-shadow: 0 0 18px #ff174488;
+}
+
+.strategy-card.green {
+  box-shadow: 0 0 18px #00e67688;
+}
+
+.strategy-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cell {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.strategy-preview.aggressive .core,
+.strategy-preview.aggressive .target {
+  background: #ff5252;
+}
+
+.strategy-preview.peaceful .core,
+.strategy-preview.peaceful .target {
+  background: #69f0ae;
+}
+
+.editor-layout {
+  inset: 20px;
+  display: grid;
+  grid-template-columns: 340px minmax(300px, 1fr);
+  gap: 18px;
+}
+
+.panel {
+  background: #05162dd9;
+  border: 1px solid #ffffff2e;
+  border-radius: 16px;
+  padding: 14px;
+  overflow: auto;
+}
+
+.lib-list,
+.installed-list {
+  display: grid;
+  gap: 10px;
+}
+
+.installed-item {
+  background: #0d2748;
+  border: 1px solid #ffffff22;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #3f51b5;
+  color: #fff;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #c62828;
+}
+
+.editor-main {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.cell-preview-wrap {
+  height: 220px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 40%, #00acc1aa, transparent 65%);
+  border-radius: 14px;
+}
+
+.cell-preview {
+  width: 150px;
+  height: 150px;
+  border-radius: 55% 45% 50% 60%;
+  box-shadow: 0 0 30px #7fc7ffaa;
+}
+
+.dna {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffd54f;
+}
